@@ -16,4 +16,4 @@ The Arduino Nano controls the pump and two motor-speed outputs through a ULN2003
 ## Document limitations
 The PDFs contain reference views and mechanical-checking pages, not Gerber manufacturing files. The documents record CAD checks; these do not establish electrical safety, motor-load suitability or regulatory compliance. Verify the actual modules, enclosure, external wiring and protection in a qualified design review before fabrication or installation.
 
-The final costed BOM is pending reconciliation against Rev05 and Rev07.
+The [costed BOM](../BOM.md) is provided as a budget reference for the preceding Rev04/Rev06 component list. The latest PCB revisions include updated components and protection arrangements; their quantities and pricing require reconciliation. The original prototype is documented in the [photo gallery](../media/prototype/README.md).

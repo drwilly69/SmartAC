@@ -1,6 +1,6 @@
 <h1 align="center">Smart A/C Control</h1>
 <p align="center"><strong>Smart Evaporative Cooler Controller</strong><br>A local-first IoT retrofit for a conventional two-speed evaporative air cooler.</p>
-<p align="center"><a href="#system-architecture">Architecture</a> · <a href="#hardware-design">Hardware</a> · <a href="#android-application">Android</a> · <a href="#project-gallery">Gallery</a> · <a href="#project-status">Status</a></p>
+<p align="center"><a href="#system-architecture">Architecture</a> · <a href="#hardware-design">Hardware</a> · <a href="BOM.md">BOM</a> · <a href="#android-application">Android</a> · <a href="#project-gallery">Gallery</a> · <a href="#project-status">Status</a></p>
 
 **Designed and developed by [Alireza Mojarad](https://mojarad.ir) · 2026**
 
@@ -14,7 +14,9 @@ The main objective is straightforward: keep everyday cooling control available o
 
 The project began as a physical, functional prototype assembled from off-the-shelf electronic modules. The initial controller was built and used before the custom PCB designs were developed. This progression helped establish the system architecture, control logic and practical wiring requirements.
 
-The next hardware iteration introduces two dedicated PCBs: a compact wall-side master controller and a larger cooler-side remote controller. The published PCB drawings represent the latest **design revisions**, not a claim that these revisions have already been manufactured, installed or electrically certified.
+The next hardware iteration introduces two dedicated PCBs: a compact wall-side master controller and a larger cooler-side remote controller. Several components and protection arrangements were updated, and the original perfboard assemblies were redesigned as custom PCBs.
+
+**The prototype photos and video show an earlier physical build, not the latest PCB hardware.** Although the component selection and physical implementation have evolved, the core concept remains unchanged: an ESP32 master, a wired RS485 link, a dedicated Arduino Nano remote controller, and independent pump and two-speed motor control. The published PCB drawings are the latest design revisions; their manufacture, installation and electrical validation are not established by the prototype photos.
 
 ## System Architecture
 
@@ -98,7 +100,7 @@ These are software design measures, not a substitute for electrical protection, 
 
 The PCB documents include component-side and copper-layer reference views and actual-size mechanical checking pages. See the [hardware notes](hardware/README.md) for design status and limitations.
 
-The complete costed bill of materials will be linked here once it is reconciled against these final PCB revisions.
+The [Bill of Materials (BOM)](BOM.md) documents the costed hardware estimate in USD. The priced-item subtotal is **$28.15**; PCB manufacturing, unpriced items, assembly, shipping and software are excluded. The estimate references the preceding Rev04/Rev06 component list, while the latest published drawings are Rev05/Rev07.
 
 ## Android Application
 
@@ -117,15 +119,26 @@ The native Android application provides a consumer-facing interface with a dedic
 
 ## Project Gallery
 
-- [Prototype photos and assembly](media/prototype/) — photos of the original physical build will be added here.
-- [Demonstration videos](media/videos/) — operation and project demonstrations.
-- [Android application screenshots](media/android/) — captured from the app.
+The photographs document the first functional, module-based implementation from component selection and perfboard assembly through bench testing and enclosure integration. These are historical development images; the newer PCB designs retain the same fundamental operating principle with updated components and layout.
+
+| Original master controller | Original remote relay controller |
+|:---:|:---:|
+| <a href="media/prototype/06-master-controller-power-supply.jpg"><img src="media/prototype/06-master-controller-power-supply.jpg" alt="Original master controller on perfboard" width="300"></a> | <a href="media/prototype/08-remote-enclosure-wiring-view-1.jpg"><img src="media/prototype/08-remote-enclosure-wiring-view-1.jpg" alt="Original remote controller installed inside an enclosure" width="300"></a> |
+
+- [Browse all 10 prototype photographs with captions](media/prototype/README.md)
+- [Watch the breathing status LED demonstration](media/videos/ready-status-led-breathing.mp4)
+- [Android application screenshots](media/android/)
+
+### Breathing status LED
+
+The WS2812 status indicator was designed to gently brighten and dim in a breathing animation. The short video captures this intentional visual effect on the original prototype, rather than a complete demonstration of the cooler's functions.
 
 ## Repository Layout
 
 ```text
 SmartAC/
 ├── README.md
+├── BOM.md                  # Costed component list (USD)
 ├── hardware/
 │   ├── README.md
 │   ├── master/             # Master Rev05 schematic and PCB PDFs
@@ -140,14 +153,14 @@ SmartAC/
 
 | Deliverable | Status |
 |---|---|
-| Physical module-based prototype | Built |
+| Physical module-based prototype | Built; 10 photographs and LED demonstration published |
 | Master PCB design | Rev05 documented |
 | Remote PCB design | Rev07 documented |
 | New PCB fabrication and electrical validation | Not yet documented |
 | ESP32 firmware | v2.7.0 development baseline |
 | Android app | v1.0.12 baseline; newer integration changes pending validation |
 | Latest public APK | Pending |
-| Final costed BOM | Pending |
+| Costed BOM | Published — previous revision estimate; latest protection details require reconciliation |
 
 ## Important Notes
 

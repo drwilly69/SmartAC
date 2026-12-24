@@ -1,5 +1,9 @@
-# Demonstration videos
+# Prototype demonstration video
 
-This folder is reserved for videos of prototype operation and project demonstrations.
+## Breathing status LED
 
-Use descriptive filenames and MP4 where practical. Large clips can be linked from a public video hosting page or attached to a dedicated release rather than committed to the source history.
+[Watch the video (MP4)](ready-status-led-breathing.mp4)
+
+The WS2812 RGB status LED was deliberately designed to gradually brighten and dim, creating a smooth breathing effect. This short clip documents that visual status behavior on the original physical prototype; it is not a full demonstration of the cooler or the newer custom PCB design.
+
+The later PCB designs update component selection and board layout while retaining the same core system concept.
