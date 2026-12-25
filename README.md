@@ -2,7 +2,7 @@
 <p align="center"><strong>Smart Evaporative Cooler Controller</strong><br>A local-first IoT retrofit for a conventional two-speed evaporative air cooler.</p>
 <p align="center"><a href="#system-architecture">Architecture</a> · <a href="#hardware-design">Hardware</a> · <a href="BOM.md">BOM</a> · <a href="#android-application">Android</a> · <a href="#project-gallery">Gallery</a> · <a href="#project-status">Status</a></p>
 
-**Designed and developed by [Alireza Mojarad](https://mojarad.ir) · 2026**
+**Designed and developed by Alireza Mojarad · 2026**
 
 ## Overview
 
@@ -186,6 +186,5 @@ The system involves mains-voltage equipment. The published documents are for tec
 
 **Alireza Mojarad**  
 Designed and developed in 2026.  
-Website: [mojarad.ir](https://mojarad.ir)
 
 © 2026 Alireza Mojarad. All rights reserved. No open-source license is granted by this documentation repository.

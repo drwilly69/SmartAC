@@ -63,4 +63,3 @@ The publicly documented Master Rev05 and Remote Rev07 drawings show separate MOV
 
 Designed and developed by **Alireza Mojarad**
 
-Website: [mojarad.ir](https://mojarad.ir)
