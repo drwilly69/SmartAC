@@ -115,7 +115,20 @@ The native Android application provides a consumer-facing interface with a dedic
 | Manual control | [View Control](media/android/control.jpg) |
 | Automation, timer and settings | [View Automation](media/android/automation.jpg) |
 
-**APK:** A public downloadable build will be added under [Releases](../../releases) after the signed application package is retrieved and checked. The APK is not included in this initial documentation commit.
+### Download Android APK
+
+[**Download Smart A/C v1.0.12 (APK)**](https://github.com/drwilly69/SmartAC/raw/refs/heads/main/android/SmartAC_v1.0.12-release.apk) · [SHA-256 checksum](android/SmartAC_v1.0.12-release.apk.sha256)
+
+| Build details | Value |
+|---|---|
+| Application | Smart A/C Control |
+| Version | 1.0.12 (version code 12) |
+| Android | 8.0 (API 26) or newer |
+| File size | 2.75 MB |
+| Package | `com.mojarad.smartac` |
+| Build | Signed release APK; CI build, tests and signature verification passed |
+
+This is a signed development-baseline build, provided for project demonstration and compatible Smart A/C installations. The app includes the author's default connection settings; access to cloud control requires valid credentials. A compatible controller is needed for live operation. The published APK does not include the Android source code.
 
 ## Project Gallery
 
@@ -139,6 +152,7 @@ The WS2812 status indicator was designed to gently brighten and dim in a breathi
 SmartAC/
 ├── README.md
 ├── BOM.md                  # Costed component list (USD)
+├── android/                 # Signed APK and SHA-256 checksum
 ├── hardware/
 │   ├── README.md
 │   ├── master/             # Master Rev05 schematic and PCB PDFs
@@ -159,7 +173,7 @@ SmartAC/
 | New PCB fabrication and electrical validation | Not yet documented |
 | ESP32 firmware | v2.7.0 development baseline |
 | Android app | v1.0.12 baseline; newer integration changes pending validation |
-| Latest public APK | Pending |
+| Latest public APK | v1.0.12 — [Download APK](https://github.com/drwilly69/SmartAC/raw/refs/heads/main/android/SmartAC_v1.0.12-release.apk) |
 | Costed BOM | Published — previous revision estimate; latest protection details require reconciliation |
 
 ## Important Notes
